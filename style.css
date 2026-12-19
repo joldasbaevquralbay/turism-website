@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100;
+    width: 100;
+}
+
+.header {
+    background-image: url(./img/photo_2026-11-17_15-04-59.jpg);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+}
+
+.header__container {
+    max-width: 1160px;
+    padding: 0 20px 0 20px;
+    padding: 25px;
+
+    margin: 0 auto;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__links {
+    display: flex;
+    gap: 10px
+}
+
+.header__links li {
+    list-style: none;
+}
+
+.header__links a {
+    text-decoration: none;
+    color: white;
+    background-color: #ffffff5b;
+    padding: 10px 12px;
+    border-radius: 50px;
+    border: 1px solid #fff;
+}
+
+.header__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 90px;
+}
+
+.header__title {
+    color: #fff;
+    font-size: 56px;
+    max-width: 50%;
+}
+
+.header_bottom button {
+    text-decoration: none;
+    color: #fff;
+    background-color: #22f50698;
+    padding: 15px 30px;
+    border-radius: 50px;
+    border: 1px solid #fff;
+
+}
+
+
+.main {
+    max-width: 100%;
+    width: 100%;
+}
+
+.first-page {}
+
+.first-page__container {
+    max-width: 1160px;
+    padding: 0 20px;
+    padding-top: 125px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.first-page__img {
+}
+
+.first-page__text {
+    max-width: 430px;
+}
+
+.first-page__text h2 {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 50px;
+    letter-spacing: 0;
+    color: #1B2687;
+}
+
+.first-page__paraghraf p {}
+
+
+/* footer  */
+
+.footer {
+    background-color: #464646;
+}
+
+
+.footer__container {
+    max-width: 1160px;
+    padding: 0 20px;
+    padding-top: 125px;
+    margin: 0 auto;
+
+    display: flex; 
+    justify-content: space-between;
+}
+
+.footer__text { 
+    font-size: 36px;
+
+}
+.green__text{ 
+    color:green
+}
+
+.footer__logos p {
+
+}
